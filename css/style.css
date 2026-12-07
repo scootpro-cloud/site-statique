@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+header {
+    background-color: #182137;
+    color: white;
+    font-weight: 500;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+
+    background-image: url("images/search.png");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 18px;
+    padding-right: 110px;
+}
+
+.logo {
+    height: 30px;
+    width: auto;
+}
+
+.hero {
+    background-image:
+        linear-gradient(90deg, #44dd89c8, #15b6e2dd),
+        url("../images/bg-header.png");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 451px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: #182137;
+    font-weight: bold;
+}
+
+.hero p {
+    margin: 5px 0 25px 0;
+    font-weight: 525;
+    font-size: 21px;
+}
+
+.hero button {
+    font: inherit;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 22px;
+    font-family: inherit;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.slogan {
+    font-weight: 800;
+    font-size: 50px;
+    margin: 0px;
+}
+
+nav a {
+    font: inherit;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav input {
+    font: inherit;
+    width: 30%;
+    padding: 10px 15px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 4px;
+    color: white;
+    font-family: inherit;
+    background-image: url("../images/search.png");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 18px;
+    padding-right: 40px;
+}
+
+nav input::placeholder {
+    color: white;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+nav button {
+    font: inherit;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 22px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.login {
+    background-color: white;
+}
+
+.register {
+    background: linear-gradient(90deg, #44DD8A, #15B7E2);
+}
+
+.section1 {
+    padding-left: 5%;
+    padding-right: 5%;
+
+    padding-top: 1%;
+}
+
+.section1 h1 {
+    font-size: 25px;
+    font-weight: 710;
+}
+
+.preview-container ul {
+    margin: 0;
+
+}
