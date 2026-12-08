@@ -1,7 +1,16 @@
+
 body {
     margin: 0;
     font-family: "Montserrat", sans-serif;
+    color: #182137;
 }
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* HEADER               */
 
 header {
     background-color: #182137;
@@ -14,59 +23,11 @@ nav {
     align-items: center;
     justify-content: space-between;
     padding: 20px 6%;
-
-    background-image: url("images/search.png");
-    background-repeat: no-repeat;
-    background-position: right 12px center;
-    background-size: 18px;
-    padding-right: 110px;
 }
 
 .logo {
     height: 30px;
     width: auto;
-}
-
-.hero {
-    background-image:
-        linear-gradient(90deg, #44dd89c8, #15b6e2dd),
-        url("../images/bg-header.png");
-
-    background-size: cover;
-    background-position: center;
-
-    min-height: 451px;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-    color: #182137;
-    font-weight: bold;
-}
-
-.hero p {
-    margin: 5px 0 25px 0;
-    font-weight: 525;
-    font-size: 21px;
-}
-
-.hero button {
-    font: inherit;
-    border: none;
-    border-radius: 5px;
-    padding: 10px 22px;
-    font-family: inherit;
-    font-weight: 500;
-    cursor: pointer;
-}
-
-.slogan {
-    font-weight: 800;
-    font-size: 50px;
-    margin: 0px;
 }
 
 nav a {
@@ -79,17 +40,17 @@ nav a {
 nav input {
     font: inherit;
     width: 30%;
-    padding: 10px 15px;
+    padding: 10px 40px 10px 15px;
+
     background-color: transparent;
     border: 1px solid white;
     border-radius: 4px;
     color: white;
-    font-family: inherit;
+
     background-image: url("../images/search.png");
     background-repeat: no-repeat;
     background-position: right 12px center;
     background-size: 18px;
-    padding-right: 40px;
 }
 
 nav input::placeholder {
@@ -106,31 +67,334 @@ nav button {
     border: none;
     border-radius: 5px;
     padding: 10px 22px;
-    font-family: inherit;
     cursor: pointer;
 }
 
 .login {
     background-color: white;
+    color: #182137;
 }
 
 .register {
     background: linear-gradient(90deg, #44DD8A, #15B7E2);
+    color: #182137;
 }
+
+
+/* HERO                 */
+
+.hero {
+    background-image:
+        linear-gradient(90deg, #44dd89c8, #15b6e2dd),
+        url("../images/bg-header.png");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 451px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+    text-align: center;
+    color: #182137;
+}
+
+.slogan {
+    font-weight: 800;
+    font-size: 50px;
+    margin: 0;
+}
+
+.hero p {
+    margin: 5px 0 25px 0;
+    font-weight: 500;
+    font-size: 21px;
+}
+
+.hero button {
+    font: inherit;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 22px;
+    font-weight: 500;
+    background-color: white;
+    color: #182137;
+    cursor: pointer;
+}
+
+/* FORMATIONS POPULAIRES */
 
 .section1 {
-    padding-left: 5%;
-    padding-right: 5%;
-
-    padding-top: 1%;
+    padding: 30px 5% 50px;
 }
 
-.section1 h1 {
-    font-size: 25px;
-    font-weight: 710;
+.section1 h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 0 0 45px;
 }
 
-.preview-container ul {
+.section2 {
+    padding: 30px 5% 50px;
+    background-color:#182137;
+    color: white;
+}
+
+.section3 {
+    padding: 30px 10% 50px;
+    background-color: white;
+    color: #182137;
+}
+
+.section2 h2 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 45px;
+}
+
+.section3Title {
+    font-size: 36px;
+    font-weight: 1000;
+    color: #182137;
+    margin: 15px 0 100px 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* Photo de profile */
+
+.pfp {
+    border-radius: 100%;
+    margin-bottom: 10px;
+}
+
+/* Grille des avis */
+
+.avis {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5%;
+}
+
+.avis-container {
+    display: grid;
+    justify-content: left;
+    font-size: 14px;
+}
+
+.avis-container h3 {
+    font-size: 22px;
     margin: 0;
+    padding-top: 15px;
+    line-height: 0;
+}
 
+.avis-container p {
+    margin-top: 8px;
+    line-height: 25px;
+}
+
+/* Grille des formations */
+
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5%;
+}
+
+.preview-container {
+    width: 100%;
+}
+
+/* Image de la formation */
+
+.preview-image {
+    position: relative;
+}
+
+.preview {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.5;
+    object-fit: cover;
+}
+
+/* Prix */
+
+.price {
+    position: absolute;
+    bottom: -15px;
+    right: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: #182137;
+    color: white;
+
+    padding: 6px 12px;
+    border-radius: 30px;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    box-shadow: 0 4px 8px #00000030;
+}
+
+.price2 {
+    position: absolute;
+    bottom: -15px;
+    right: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: #ffffff;
+    color: #182137;
+
+    padding: 6px 12px;
+    border-radius: 30px;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    box-shadow: 0 4px 8px #00000030;
+}
+
+.price del {
+    font-size: 10px;
+    font-weight: 400;
+}
+
+/* Informations de la formation */
+
+.preview-content {
+    padding: 25px 12px 0;
+}
+
+.preview-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.preview-content p {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Étoiles */
+
+.rating {
+    color: #ffc400;
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin: 4px 0;
+}
+
+.empty-star {
+    color: #f9e6a4;
+}
+
+/* Bouton voir plus */
+
+.more-courses {
+    display: block;
+
+    margin: 45px auto 0;
+    padding: 12px 28px;
+
+    background-color: #182137;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font: inherit;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.more-courses2 {
+    display: block;
+
+    margin: 45px auto 0;
+    padding: 12px 28px;
+
+    background-color: #ffffff;
+    color: #182137;
+
+    border: none;
+    border-radius: 6px;
+
+    font: inherit;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+/* ==================== */
+/* RESPONSIVE           */
+/* ==================== */
+
+@media (max-width: 1000px) {
+    .courses-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+    }
+
+    .slogan {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .courses-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    nav input {
+        width: 100%;
+    }
+
+    .slogan {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section1 h2 {
+        font-size: 26px;
+    }
+
+    .section3 h3 {
+        font-size: 26px;
+    }
+
+    .section2 h2 {
+        font-size: 26px;
+    }
 }

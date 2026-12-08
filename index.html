@@ -1,47 +1,288 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Klivio - Les formations populaires</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<header>
-    <nav>
-        <img class="logo" src="images/logo.png" alt="Klivio">
-        <a href="#">Les formations</a>
-        <input type="search" placeholder="Rechercher">
-
-        <div class="auth-buttons">
-            <button class="login">Connexion</button>
-            <button class="register">Inscription</button>
-        </div>
-    </nav>
-
-    <section class="hero">
-        <h1 class="slogan" >KLIVIO, L’ALLIÉ DE VOTRE PROGRESSION</h1>
-        <p>LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</p>
-        <button>En savoir plus</button>
-    </section>
-</header>
-
 <body>
-    <div class="section1">
-        <h1>Les formations populaires</h1>
-        <ul>
-            <div class="preview-container">
-                <img class="preview" src="images/img-course.png" alt="Klivio">
-                <div>
-                    <ul>
-                        <h1>Parler en public</h1>
-                        <h1>Parler en public</h1>
-                    </ul>
-                </div>
+
+    <header>
+        <nav>
+            <img class="logo" src="images/logo.png" alt="Klivio">
+
+            <a href="#">Les formations</a>
+
+            <input type="search" placeholder="Rechercher" aria-label="Rechercher">
+
+            <div class="auth-buttons">
+                <button class="login">Connexion</button>
+                <button class="register">Inscription</button>
             </div>
-        </ul>
-    </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 class="slogan">KLIVIO, L’ALLIÉ DE VOTRE PROGRESSION</h1>
+            <p>LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</p>
+            <button>En savoir plus</button>
+        </section>
+
+        <section class="section1">
+            <h2>Les formations populaires</h2>
+
+            <div class="courses-container">
+                <article class="preview-container">
+                    <div class="preview-image">
+                        <img class="preview" src="images/img-course.png" alt="">
+
+                        <span class="price">
+                            15,99 € <del>60 €</del>
+                        </span>
+                    </div>
+
+                    <div class="preview-content">
+                        <h3>Parler en public</h3>
+
+                        <p>Sonia Lefèvre | Coach prise de parole</p>
+
+                        <div class="rating">
+                            ★★★★★
+                        </div>
+
+                        <p>Gagnez en aisance et captez votre auditoire</p>
+                    </div>
+                </article>
+
+                <!-- Formation 2 -->
+
+                <article class="preview-container">
+                    <div class="preview-image">
+                        <img class="preview" src="images/img-course.png" alt="">
+
+                        <span class="price">
+                            15,99 € <del>60 €</del>
+                        </span>
+                    </div>
+
+                    <div class="preview-content">
+                        <h3>Gérer le stress</h3>
+
+                        <p>Lucie Garnier | Formatrice</p>
+
+                        <div class="rating">
+                            ★★★★<span class="empty-star">★</span>
+                        </div>
+
+                        <p>Apprenez à rester serein face aux défis</p>
+                    </div>
+                </article>
+
+                <!-- Formation 3 -->
+
+                <article class="preview-container">
+                    <div class="preview-image">
+                        <img class="preview" src="images/img-course.png" alt="">
+
+                        <span class="price">
+                            15,99 € <del>60 €</del>
+                        </span>
+                    </div>
+
+                    <div class="preview-content">
+                        <h3>Travailler en équipe</h3>
+
+                        <p>David Moreau | Expert</p>
+
+                        <div class="rating">
+                            ★★★★★
+                        </div>
+
+                        <p>Collaborez efficacement, même à distance</p>
+                    </div>
+                </article>
+
+                <!-- Formation 4 -->
+
+                <article class="preview-container">
+                    <div class="preview-image">
+                        <img class="preview" src="images/img-course.png" alt="">
+
+                        <span class="price">
+                            15,99 € <del>60 €</del>
+                        </span>
+                    </div>
+
+                    <div class="preview-content">
+                        <h3>Gérer son temps</h3>
+
+                        <p>Claire Dumas | Coach organisation</p>
+
+                        <div class="rating">
+                            ★★★★<span class="empty-star">★</span>
+                        </div>
+
+                        <p>Optimisez vos journées et gagnez en efficacité</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <button class="more-courses">
+                Voir plus de formations
+            </button>
+
+        </section>
+
+        <section class="section2">
+            <h2>Les formations récentes</h2>
+
+            <div class="courses-container">
+                <article class="preview-container">
+                    <div class="preview-image">
+                        <img class="preview" src="images/img-course.png" alt="">
+
+                        <span class="price2">
+                            15,99 € <del>60 €</del>
+                        </span>
+                    </div>
+
+                    <div class="preview-content">
+                        <h3>Parler en public</h3>
+
+                        <p>Sonia Lefèvre | Coach prise de parole</p>
+
+                        <div class="rating">
+                            ★★★★★
+                        </div>
+
+                        <p>Gagnez en aisance et captez votre auditoire</p>
+                    </div>
+                </article>
+
+                <!-- Formation 2 -->
+
+                <article class="preview-container">
+                    <div class="preview-image">
+                        <img class="preview" src="images/img-course.png" alt="">
+
+                        <span class="price2">
+                            15,99 € <del>60 €</del>
+                        </span>
+                    </div>
+
+                    <div class="preview-content">
+                        <h3>Gérer le stress</h3>
+
+                        <p>Lucie Garnier | Formatrice</p>
+
+                        <div class="rating">
+                            ★★★★<span class="empty-star">★</span>
+                        </div>
+
+                        <p>Apprenez à rester serein face aux défis</p>
+                    </div>
+                </article>
+
+                <!-- Formation 3 -->
+
+                <article class="preview-container">
+                    <div class="preview-image">
+                        <img class="preview" src="images/img-course.png" alt="">
+
+                        <span class="price2">
+                            15,99 € <del>60 €</del>
+                        </span>
+                    </div>
+
+                    <div class="preview-content">
+                        <h3>Travailler en équipe</h3>
+
+                        <p>David Moreau | Expert</p>
+
+                        <div class="rating">
+                            ★★★★★
+                        </div>
+
+                        <p>Collaborez efficacement, même à distance</p>
+                    </div>
+                </article>
+
+                <!-- Formation 4 -->
+
+                <article class="preview-container">
+                    <div class="preview-image">
+                        <img class="preview" src="images/img-course.png" alt="">
+
+                        <span class="price2">
+                            15,99 € <del>60 €</del>
+                        </span>
+                    </div>
+
+                    <div class="preview-content">
+                        <h3>Gérer son temps</h3>
+
+                        <p>Claire Dumas | Coach organisation</p>
+
+                        <div class="rating">
+                            ★★★★<span class="empty-star">★</span>
+                        </div>
+
+                        <p>Optimisez vos journées et gagnez en efficacité</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <button class="more-courses2">
+                Voir plus de formations
+            </button>
+
+        </section>
+
+        <section class="section3">
+            <h3 class="section3Title">AVIS CLIENTS</h3>
+            
+            <article class="avis">
+                <div class="avis-container">
+                    <img class="pfp" src="images/juliette.png" alt="profile picture">
+                    <h3>Juliette</h3>
+                    <div class="rating">
+                            ★★★★★
+                    </div>
+
+                    <p>J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets<br>
+pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire<br>
+et la progression est motivante — parfait pour se former en autonomie.</p>
+                </div>
+            </article>
+
+            <article class="avis">
+                <div class="avis-container">
+                    <img class="pfp" src="images/juliette.png" alt="profile picture">
+                    <h3>Juliette</h3>
+                    <div class="rating">
+                            ★★★★★
+                    </div>
+
+                    <p>J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets<br>
+pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire<br>
+et la progression est motivante — parfait pour se former en autonomie.</p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
 </body>
 
 </html>
