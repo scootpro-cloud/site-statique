@@ -145,7 +145,7 @@ nav button {
 }
 
 .section3 {
-    padding: 30px 10% 50px;
+    padding: 30px 10% 130px;
     background-color: white;
     color: #182137;
 }
@@ -161,9 +161,122 @@ nav button {
     font-size: 36px;
     font-weight: 1000;
     color: #182137;
-    margin: 15px 0 100px 0;
+    margin: 15px 0 70px 0;
     display: flex;
     justify-content: center;
+}
+
+.section4Title {
+    font-size: 36px;
+    font-weight: 1000;
+}
+
+.section4 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 5%;
+    padding: 5% 5% 5%;
+    background-color: #f5f5f5;
+}
+
+.section4 ul {
+    list-style: none;
+}
+
+.section4 li {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.section4 > img {
+    width: 90%;
+    height: auto;
+    justify-self: center;
+}
+
+.section5Title {
+    font-size: 36px;
+    font-weight: 1000;
+}
+
+.section5 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 5%;
+    padding: 1% 5% 0;
+    background-color: #44DD8A;
+}
+
+.section5 ul {
+    list-style: none;
+}
+
+.section5 li {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.section5 > img {
+    width: 90%;
+    height: auto;
+    justify-self: center;
+}
+
+.section6Title {
+    font-size: 40px;
+    font-weight: 1000;
+}
+
+.section6 {
+    display: flex;
+    justify-content: center;
+    background-color: #F5F5F5;
+}
+
+.big-logo {
+    background-color: #152237;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.apropos {
+    justify-content: center;
+    flex: 1;
+    align-items: center;
+    margin-left: 5%;
+    margin-top: 10%;
+    margin-bottom: 10%;
+}
+
+.apropos > p {
+    margin-right: 20%;
+    font-size: 18px;
+}
+
+.section7 {
+    text-align: center;
+}
+
+.section7 > h6 {
+    margin-top: 60px;
+    margin-bottom: 10px;
+}
+
+.ligne {
+    width: 350px;
+    border: none;
+    border-top: 2px solid #44DD8A;
+    margin: 20px auto 40px;
 }
 
 /* Photo de profile */
@@ -175,12 +288,11 @@ nav button {
 
 /* Grille des avis */
 
-.avis {
-    display: flex;
-    justify-content: center;
-    flex-direction: row;
+.avis-grid {
+    display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 5%;
+    gap: 3%;
+    margin: 0 -3%;
 }
 
 .avis-container {
@@ -192,13 +304,18 @@ nav button {
 .avis-container h3 {
     font-size: 22px;
     margin: 0;
-    padding-top: 15px;
+    padding-top: 10px;
     line-height: 0;
+}
+
+.avis-container .rating {
+    margin: 12px 0 4px;
 }
 
 .avis-container p {
     margin-top: 8px;
-    line-height: 25px;
+    line-height: 30px;
+    font-size: min(15px, 0.9vw);
 }
 
 /* Grille des formations */
@@ -349,6 +466,15 @@ nav button {
 /* ==================== */
 
 @media (max-width: 1000px) {
+    .avis-grid {
+        grid-template-columns: 1fr;
+        margin: 0;
+    }
+
+    .avis-container p {
+        font-size: 14px;
+    }
+
     .courses-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 40px;
