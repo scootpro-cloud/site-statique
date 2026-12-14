@@ -25,6 +25,10 @@ nav {
     padding: 20px 6%;
 }
 
+.nav-b {
+    display: none;
+}
+
 .logo {
     height: 30px;
     width: auto;
@@ -243,6 +247,7 @@ nav button {
 
 .big-logo {
     background-color: #152237;
+    aspect-ratio: 1 / 1;
     display: flex;
     flex: 1;
     justify-content: center;
@@ -261,6 +266,11 @@ nav button {
 .apropos > p {
     margin-right: 20%;
     font-size: 18px;
+}
+
+.big-logo img {
+    max-width: 80%;
+    height: auto;
 }
 
 /* Dernière section */
@@ -344,19 +354,21 @@ nav button {
 
 footer {
     background-color: #182137;
-    height: 480px;
     color: #F5F5F5;
+    padding-bottom: 40px;
 }
 
 .footer-logo {
     width: 243px;
-    height: 87px;
+    max-width: 100%;
+    height: auto;
 }
 
 .footer-top {
     padding: 6%;
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
     gap: 40px;
 }
 
@@ -364,6 +376,8 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
     padding: 0 6%;
 }
 
@@ -433,7 +447,7 @@ footer {
 .avis-container {
     display: grid;
     justify-content: left;
-    font-size: 14px;
+    font-size: 16px;
 }
 
 .avis-container h3 {
@@ -630,6 +644,22 @@ footer {
 }
 
 @media (max-width: 600px) {
+    .auth-buttons {
+        display: none;
+    }
+
+    .search-bar {
+        display: none;
+    }
+
+    nav a {
+        display: none;
+    }
+
+    .nav-b {
+        display: block;
+    }
+
     .courses-container {
         grid-template-columns: 1fr;
         gap: 30px;
@@ -657,5 +687,107 @@ footer {
 
     .section2 h2 {
         font-size: 26px;
+    }
+
+     .avis-container {
+        justify-content: center;
+        justify-items: center;
+        text-align: left;
+    }
+
+    .section4 {
+        display: grid;
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        align-items: center;
+        gap: 15px;
+        padding: 5% 5% 5%;
+        background-color: #f5f5f5;
+    }
+
+    .section4Title {
+        text-align: center;
+    }
+
+    .section5 {
+        grid-template-columns: 1fr;
+        row-gap: 20px;
+        padding: 0%;
+    }
+
+    .section5 .avantage-text {
+        display: contents;
+    }
+
+    .section5Title {
+        order: -1;
+        text-align: center;
+    }
+
+    .section5 > img {
+        justify-self: center;
+    }
+
+    .section5 li {
+        justify-content: left;
+        text-align: left;
+    }
+
+    .section6 {
+        flex-direction: column;
+    }
+
+    .section6Title {
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .apropos {
+        margin: 40px 6%;
+    }
+
+    .apropos > p {
+        margin-right: 0;
+    }
+
+    .big-logo {
+        padding: 5  0px 0;
+    }
+
+    .footer-top {
+        flex-direction: column;
+    }
+
+    .footer-buttons button {
+        margin: 5px 0;
+    }
+
+    .footer-coords {
+        text-align: center;
+    }
+
+    .footer-coords > ul {
+        display: grid;
+        justify-content: center;
+    }
+
+    .footer-mentions {
+        text-align: center;
+    }
+
+    .footer-mentions > ul {
+        display: grid;
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        display: none;
+    }
+
+    .footer-buttons {
+        display: none;
+    }
+
+    .ligne2 {
+        display: none;
     }
 }
