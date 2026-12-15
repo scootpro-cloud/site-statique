@@ -362,6 +362,7 @@ footer {
     width: 243px;
     max-width: 100%;
     height: auto;
+    align-self: flex-start;
 }
 
 .footer-top {
@@ -749,6 +750,34 @@ footer {
         margin-right: 0;
     }
 
+    .section6Title {
+        padding-bottom: 20px;
+        font-size: 40px;
+    }
+
+
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .ligne {
+        display: none;
+    }
+
+    .message-box {
+        min-height: 250px;
+    }
+
+    .contact-form {
+        width: 90%;
+    }
+
+    .contact-form button {
+        width: 500px;
+    }
+
     .big-logo {
         padding: 5  0px 0;
     }
@@ -789,5 +818,9 @@ footer {
 
     .ligne2 {
         display: none;
+    }
+
+    .footer-logo {
+        align-self: center;
     }
 }
